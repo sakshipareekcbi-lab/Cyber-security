@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing Awareness</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6fb;
+    }
+
+    header {
+      background: #1a73e8;
+      padding: 15px;
+      text-align: center;
+      color: #fff;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    .main-nav {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .main-nav li {
+      position: relative;
+    }
+
+    .main-nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      background: #fff;
+      list-style: none;
+      padding: 8px 0;
+      margin: 0;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      top: 100%;
+      left: 0;
+      min-width: 150px;
+    }
+
+    .dropdown-menu li a {
+      color: #333;
+      padding: 6px 12px;
+      display: block;
+      text-decoration: none;
+    }
+
+    .dropdown:hover .dropdown-menu {
+      display: block;
+    }
+    .hero-banner {
+      position: relative;
+      height: 320px;
+      overflow: hidden;
+      background: linear-gradient(-45deg, #1a73e8, #1976d2, #0d47a1, #2196f3);
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+      margin: 0;
+    }
+
+    .module-container {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .intro {
+      font-size: 16px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .card {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+      background: #fdfdfd;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 18px;
+      border: 1px solid #e3e6eb;
+    }
+    .card:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .card img {
+      width: 280px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-content {
+      flex: 2;
+    }
+
+    .card-content ul {
+      padding-left: 18px;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #1a73e8;
+    }
+
+    .card iframe {
+      width: 100%;
+      height: 315px;
+      border-radius: 8px;
+      border: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .navigation {
+      margin-top: 15px;
+      display: flex;
+      justify-content:space-between;
+      margin-left: 10rem;
+      gap: 10rem;
+    }
+
+    .btn {
+      background: #1a73e8;
+      color: #fff;
+      padding: 5px 13px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      transition: 0.2s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: #0d47a1;
+    }
+
+    .btn.secondary {
+      background: #777;
+    }
+
+    .btn.secondary:hover {
+      background: #555;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        flex-direction: column !important;
+      }
+
+      .card img,
+      .card-content {
+        flex: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CyberSafe Campus</h1>
+    <nav>
+      <ul class="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="training.html">Training ▼</a>
+          <ul class="dropdown-menu">
+            <li><a href="phishing.html">Phishing</a></li>
+            <li><a href="safe-browsing.html">Safe Browsing</a></li>
+            <li><a href="password-safety.html">Password Safety</a></li>
+            <li><a href="social-engineering.html">Social Engineering</a></li>
+          </ul>
+        </li>
+        <li><a href="quiz.html">Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero-banner">
+    <div class="hero-content">
+      <h1>Phishing Awareness</h1>
+    </div>
+  </section>
+
+  <div class="module-container">
+    <p class="intro">
+      Phishing is a type of cyberattack where criminals disguise themselves as trusted entities 
+      to trick people into revealing sensitive data like <b>passwords, bank details, and personal info</b>. 
+      It is one of the most common threats faced by young adults online.
+    </p>
+
+    <div class="card">
+      <h2>Watch: What is Phishing?</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/3uaF6sn4ZpQ?si=EIJwj6SvT_8RrrXr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>></iframe>
+    </div>
+
+    <div class="card">
+      <img src="https://img.freepik.com/free-vector/phishing-concept-illustration_114360-1604.jpg" alt="Types of Phishing">
+      <div class="card-content">
+        <h2>Common Types of Phishing</h2>
+        <ul>
+          <li><b>Email Phishing:</b> Fake emails pretending to be from banks or companies.</li>
+          <li><b>Spear Phishing:</b> Personalized attacks using your name or workplace info.</li>
+          <li><b>Smishing:</b> Phishing via SMS with malicious links.</li>
+          <li><b>Vishing:</b> Fraudulent phone calls pretending to be support or banks.</li>
+          <li><b>Clone Phishing:</b> Real emails copied but with fake links.</li>
+          <li><b>Pharming:</b> Redirecting users from real websites to fake ones.</li>
+          <li><b>Crypto/Investment Scams:</b> Fake offers with huge returns.</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://img.freepik.com/free-vector/fraudulent-email-concept_23-2148512301.jpg?w=740&t=st=1693246397~exp=1693246997~hmac=5eebd4f67d618601a11f61b7b6d87dc672e6d3e3938031ee3ebd1b55a3b9e5e9" alt="Real-Life Examples" />
+      <div class="card-content">
+        <h2>Real-Life Examples</h2>
+        <ul>
+          <li>Fake job offers asking you to click attachments → installs malware.</li>
+          <li>Discount shopping sites that steal money.</li>
+          <li>Public Wi-Fi traps capturing your logins.</li>
+          <li>COVID-19 scam emails about donations or vaccines.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://img.freepik.com/free-vector/online-scam-concept-illustration_114360-7883.jpg" alt="Warning Signs of Phishing" />
+      <div class="card-content">
+        <h2>Warning Signs of Phishing</h2>
+        <ul>
+          <li>Generic greetings like "Dear User".</li>
+          <li>Urgent messages such as "Account blocked in 24 hrs".</li>
+          <li>Suspicious domains (e.g., paypaI.com instead of paypal.com).</li>
+          <li>Unknown attachments or shortened links.</li>
+          <li>Requests for sensitive data by email/SMS.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Screenshot 2025-08-28 151506.png" alt="How to Protect Yourself" />
+      <div class="card-content">
+        <h2>How to Protect Yourself</h2>
+        <ul>
+          <li>Verify sender email before clicking links.</li>
+          <li>Hover over links to see the real URL.</li>
+          <li>Enable <b>Two-Factor Authentication</b>.</li>
+          <li>Never use public Wi-Fi for banking.</li>
+          <li>Use a password manager for strong unique passwords.</li>
+          <li>Keep browser & apps updated.</li>
+          <li>Report phishing attempts immediately.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Screenshot 2025-08-28 151804.png" alt="Emerging Phishing Trends" />
+      <div class="card-content">
+        <h2>Emerging Phishing Trends</h2>
+        <ul> 
+          <li>AI-powered phishing emails (perfect grammar, personalized).</li> 
+          <li>Deepfake vishing – cloned voices of CEOs or managers.</li> 
+          <li>Social media phishing via fake LinkedIn or Instagram profiles.</li> 
+          <li>QR Code phishing (Quishing) redirecting to fake login pages.</li> 
+        </ul>
+      </div>
+    </div>
+
+       <div class="navigation">
+         <a href="traning.html" class="btn secondary">⬅ Back to Training</a>
+          <a href="password-safety.html" class="btn">Next: password-sefety ➝</a> 
+        </div>
+
+</body>
+</html>
+
+        
+
+    
+
+
+
+  
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
